@@ -12,7 +12,7 @@ module player_ctrl(
     input  wire        can_move,
     output reg  [9:0] player_x,
     output reg  [9:0] player_y,
-    output reg [9:0] check_x, // 送 maze_maps 计算 can_move
+    output reg [9:0] check_x,
     output reg [9:0] check_y
 );
 
