@@ -1,12 +1,12 @@
 `timescale 1ns / 1ns
 
 module Top(
-    input  wire        sys_clk,     // 50MHz
-    input  wire        sys_rst_n,   // 低有效复位
-    input  wire        btn_up,      // B2
-    input  wire        btn_down,    // B3
-    input  wire        btn_left,    // B4
-    input  wire        btn_right,   // B5
+    input  wire        sys_clk,
+    input  wire        sys_rst_n,
+    input  wire        btn_up,    // B2
+    input  wire        btn_down,  // B3
+    input  wire        btn_left,  // B4
+    input  wire        btn_right, // B5
     output wire        hsync,
     output wire        vsync,
     output wire [15:0] rgb
